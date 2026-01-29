@@ -1,0 +1,104 @@
+# Dependencies
+node_modules/
+python/venv/
+python/__pycache__/
+python/src/__pycache__/
+python/tests/__pycache__/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Build artifacts
+artifacts/
+cache/
+typechain-types/
+
+# Deployment records
+deployments/*.json
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Hardhat
+coverage/
+coverage.json
+
+# Temporary files
+tmp/
+temp/
+
+# Python virtual environment
+venv/
+env/
+ENV/
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Frontend build
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# Hardhat
+coverage/
+coverage.json
+typechain-types/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+test_crosschain.db
+crosschain.db

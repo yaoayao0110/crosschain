@@ -1,0 +1,32 @@
+========================================
+GitHub上传步骤（简单版）
+========================================
+
+方法一：使用脚本（最简单）
+---------------------------
+1. 双击运行：上传到GitHub.bat
+2. 按照提示操作即可
+
+方法二：手动上传
+---------------------------
+1. 在GitHub上创建新仓库
+   - 访问：https://github.com/new
+   - 填写仓库名称：crosschain-tokenpool
+   - 选择Public或Private
+   - 不要勾选"Initialize with README"
+
+2. 在项目目录打开PowerShell或CMD，运行：
+
+   git init
+   git add .
+   git commit -m "Initial commit: Cross-chain token pool"
+   git branch -M main
+   git remote add origin https://github.com/你的用户名/crosschain-tokenpool.git
+   git push -u origin main
+
+3. 如果提示需要认证，使用Personal Access Token：
+   - GitHub Settings → Developer settings → Personal access tokens
+   - 生成新token，权限选择repo
+   - 使用token作为密码
+
+详细步骤请查看：GITHUB_UPLOAD_GUIDE.md
